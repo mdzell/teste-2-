@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+    <div class="cabecalho">
+        <img src="imagens/ChatGPT Image 15 de jul. de 2026, 22_43_26.png" class="logo" alt="Logo">
+
+        <div class="textoHeader">
+            <h1>Pata Feliz</h1>
+            <p>Petshop - Cuidado e carinho pro seu melhor amigo.</p>
+        </div>
+    </div>
+        </header>
+
+    <nav>
+        <a href="#cadastro">Cadastro</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#produtos">Produtos</a>
+    </nav>
+
+    <main>
+        <section id="cadastro">
+            <div class="titulo">
+                <h2>Cadastro de cliente</h2>
+            </div>
+
+            <form class="caixa" id="formCadastro">
+                <h3>Dados do tutor</h3>
+
+            <div class="campos">
+            <div class="campo">
+                <input type="text" id="nomeTutor" placeholder="Nome do tutor">
+            </div>
+
+            <div class="campo">
+                <input type="tel" id="telefone" placeholder="Telefone">
+            </div>
+
+            <div class="campo grande">
+                <input type="text" id="endereco" placeholder="endereço">
+            </div>
+
+            <div class="campo">
+                <label>Data do atendimento</label>
+                <input type="date" id="dataAtendimento">
+            </div>
+
+            </div>
+            
+            <h3>Dados do Animal</h3>
+            <div class="campos">
+
+    <div class="campo">
+        <input type="text" id="nomeAnimal" placeholder="Nome do animal">
+    </div>
+
+    <div class="campo">
+        <input type="date" id="dataNascimento">
+    </div>
+
+    <div class="campo">
+        <select id="porte">
+          <option value="">Selecione o porte</option>
+          <option value="Mini">Mini | até 5kg </option>
+          <option value="Pequeno">Pequeno | até 10kg</option>
+          <option value="Médio">Médio | até 25kg</option>
+          <option value="Grande">Grande | até 45kg</option>
+          <option value="Gigante">Gigante | acima de 45kg</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <select id="sexo">
+          <option value="">Selecione o sexo</option>
+          <option value="Macho">Macho</option>
+          <option value="Fêmea">Fêmea</option>
+        </select>
+    </div>
+</div>
+            <button class="botao" type="submit">Cadastrar</button>
+            </form>
+        </section>
+
+        <div class="linha"></div>
+        <section id="clientes">
+            <h2>Clientes cadastrados</h2>
+
+            <div class="cards" id="listaClientes"></div>
+        </section>
+
+        <div class="linha"></div>
+
+        <section id="produtos">
+            <h2>Produtos</h2>
+            <div class="cards">
+                <article class="card">
+                <div class="img">🦴</div>
+                <h3>Petisco</h3>
+                <p>R$ 12.00</p>
+                <span class="adicionar" data-produto="Petisco">+ Adicionar</span>
+                </article>
+
+                <article class="card">
+                    <div class="img">🧸</div>
+                    <h3>Brinquedo</h3>
+                    <p>R$ 24.00</p>
+                    <span class="adicionar" data-produto="Brinquedo">+ Adicionar</span>
+                </article>
+
+                <article class="card">
+                    <div class="img">🥣</div>
+                    <h3>Ração</h3>
+                    <p>R$ 35.00</p>
+                    <span class="adicionar" data-produto="Ração">+ Adicionar</span>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="modal">
+
+        <div class="modalConteudo">
+        <span class="fechar" id="fecharModal">×</span>
+        <div id="dadosModal"></div>
+  </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
